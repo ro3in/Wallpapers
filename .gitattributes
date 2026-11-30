@@ -1,0 +1,6 @@
+# keep the images out of text diffs
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.webp binary
